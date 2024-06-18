@@ -1,5 +1,3 @@
-The required software is described here: https://gitlab.nikhef.nl/muonlab/muonlab  
-
 # Prerequisites
 
 You should have an installation of the conda or mamba package managers installed. It also helps if you have git installed 
