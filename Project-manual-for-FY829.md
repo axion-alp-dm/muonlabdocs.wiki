@@ -24,6 +24,12 @@ Below is a list of book chapters that you can read in order to prepare for the p
 
 Especially with references 1. and 2. above you should be able to answer the following questions. These will be discussed _before_ we setup the measurement. 
 
+- [x] What's the most abundant particle species found for primary cosmic rays?
+- [x] What's the composition of primary cosmic rays and why are light elements more abundant than the average abundance found in the solar system? 
+- [x] What is the general shape of the primary cosmic ray spectrum?
+- [x] What is the origin of the "knee" feature in the spectrum?
+- [x] Why are there cut offs at low and high energies in the spectrum?
+- [x] What are possible sources of primary cosmic rays up to the knee and at energies beyond the knee?
 - [x] What are the main processes that create secondary cosmic rays at sea level?
 - [x] What is the composition of the secondary cosmic rays at sea level?
 - [x] What are the conserved quantities in interactions of leptons?
@@ -79,4 +85,28 @@ Your count rate should definitely be _below_ your estimated rate. Also, not all 
 
 - [x] Now, set your PMT voltage to a value such that your count rate is below your estimate. You might want to check the pulses with an oscilloscope. Reasonable values should be around 150 mV for the threshold level and a PMT voltage 50-100 mV below the maximum value. 
 
+## Ready for measurement
+
+Confirm with your teacher that your selected trigger threshold and PMT voltage values make. Then, you're ready for measurement. You can measure the total hit rate, muon lifetime, and muon velocity at the same time, by hitting the start buttons in the individual tabs in the GUI. Please stop the recording of the waveforms. If you haven't specified a file name yet, the GUI will ask you once you hit the first start button where the output should be saved. Specify a path and file name and confirm. The data will continuously saved in a csv (comma separated value) file, so even in the unlikely case that the computer crashes the data won't be lost completely. 
+
+- [x] Think about the placement of the two detectors. If you want to measure the muon velocity, how do have the place the detectors with respect to each other? Do you have to take any other measurement in order to determine the velocity?
+
+Once everything is set up, you can start the measurement. At the very least, you should collect data for a couple of days to gather sufficient statistics. 
+
+You can read on the data analysis on [this page](). 
+
+# Questions on ionization losses in the detector
+
+While the measurement is running, you should also work on the following questions on the energy loss of the muons traversing the scintillator:
+
+- [x] Describe the general characterstics of the energy losses of charge particles in matter.
+- [x] What process is described by the Bethe equation?
+- [x] How is the momentum $|\vec{p}|$ related to $\beta\gamma$?
+- [x] At which momentum do we have the minimum of ionization in terms of the rest mass of a particle?
+- [x] What's the reason for the increase of the ionization after the minimum (higher values of $\beta\gamma$)?
+- [x] Why can't you - strictly speaking - apply the Bethe equation to electrons?
+- [x] Which probability distribution governs the amount of energy lost in the detector?
+- [x] How is this distribution different from a Gaussian distribution?
+- [x] How does the mean energy loss, given by the Bethe equation, depend on the thickness of the detector? How does the most probable energy loss depend on the thickness?
+- [x] Our scintillator is made of polymethylmethacrylate (PMMA). Using the values given by [the Particle Data Group (PDG) for PMMA](https://pdg.lbl.gov/2023/AtomicNuclearProperties/HTML/polymethylmethacrylate_acrylic.html), plot the Bethe equation (neglecting the $\delta$ term). Compare your results to the tabulated values also provided by the PDG. What's the most probable value of the energy loss?
 
