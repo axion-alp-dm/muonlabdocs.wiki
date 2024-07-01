@@ -93,8 +93,6 @@ Confirm with your teacher that your selected trigger threshold and PMT voltage v
 
 Once everything is set up, you can start the measurement. At the very least, you should collect data for a couple of days to gather sufficient statistics. 
 
-You can read on the data analysis on [this page](). 
-
 # Questions on ionization losses in the detector
 
 While the measurement is running, you should also work on the following questions on the energy loss of the muons traversing the scintillator:
@@ -110,3 +108,6 @@ While the measurement is running, you should also work on the following question
 - [x] How does the mean energy loss, given by the Bethe equation, depend on the thickness of the detector? How does the most probable energy loss depend on the thickness?
 - [x] Our scintillator is made of polymethylmethacrylate (PMMA). Using the values given by [the Particle Data Group (PDG) for PMMA](https://pdg.lbl.gov/2023/AtomicNuclearProperties/HTML/polymethylmethacrylate_acrylic.html), plot the Bethe equation (neglecting the $\delta$ term). Compare your results to the tabulated values also provided by the PDG. What's the most probable value of the energy loss?
 
+# Data analysis
+
+After the data taking is completed, you can proceed with the data analysis. You can find more details on the data analysis on [this page](). 
