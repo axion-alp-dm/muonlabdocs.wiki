@@ -93,10 +93,11 @@ Confirm with your teacher that your selected trigger threshold and PMT voltage v
 
 Once everything is set up, you can start the measurement. At the very least, you should collect data for a couple of days to gather sufficient statistics. 
 
-# Questions on ionization losses in the detector
+# Questions on muon detection in the detector
 
-While the measurement is running, you should also work on the following questions on the energy loss of the muons traversing the scintillator:
+While the measurement is running, you should also work on the following questions on the general detection principle and the energy loss of the muons traversing the scintillator:
 
+- [x] Describe the general working principal of the MuonLab detector. What's a scintillator? How does a PMT work?
 - [x] Describe the general characterstics of the energy losses of charge particles in matter.
 - [x] What process is described by the Bethe equation?
 - [x] How is the momentum $|\vec{p}|$ related to $\beta\gamma$?
