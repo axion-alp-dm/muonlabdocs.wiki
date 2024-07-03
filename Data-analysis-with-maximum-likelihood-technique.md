@@ -1,10 +1,8 @@
-# Data analysis using the maximum likelihood technique
-
 This page describes how you can analyze the data recorded with the MuonLab setup using the technique of maximum likelihood. 
 
 The page is meant for students at the graduate (masters) level taking a lab course, such as the FY829 course at SDU. It's meant as a starting point for your data analysis and does not provide a step-by-step guide and what you're supposed to do (or not to do). There are some questions for you (marked with a box and with check mark ) to guide you through the analysis steps. Please discuss questions, your results, and how to present them with your teacher. 
 
-## Literature
+# Literature
 
 The analysis methods described here are very nicely described in Glen Cowan's book _Statisitcal Data Analysis_, published by _Oxford Science Publications_. (Unfortunately, this book is not available - at least I didn't find it - in the SDU library.)
 
@@ -19,12 +17,12 @@ You also might want to check out Glen's talks on Statistics 101 at the [phystat 
 
 It also does not hurt to review the law of radioactive decays, described, e.g., in Wolfgang Demtröder, Nuclear and Particle Physics, Ch. 3.2.1. [SDU library link](https://link-springer-com.proxy1-bib.sdu.dk/book/10.1007/978-3-030-58313-2)
 
-## The data analysis 
+# The data analysis 
 
 Here, we sketch how you will perform the data analysis. We will use `python` for the most part for the numerical calculations and plotting. We will use the python packages `numpy`, `scipy`, `matplotlib` and `pandas`. Optionally, for treating units and physical constants, we will make use of `astropy`. If you don't have these packages installed and want to analyze the data on your personal computer or laptop, we strongly suggest that you install them with a package manager such as `conda` or `mamba`. Alternatively, you can carry out the analysis on [SDU UCloud](cloud.sdu.dk) where the relevant packages are already installed. 
 
 
-### Reloading the data 
+## Reloading the data 
 
 If you followed the [instructions for setting up the MuonLab experiment](https://github.com/axion-alp-dm/muonlabdocs/wiki/Project-manual-for-FY829), you should, after a few days of data taking have collected sufficient data for analysis. The data is stored in `csv` format, i.e., a file with comma separated values. 
 
@@ -54,7 +52,7 @@ n, bins, patches = plt.hist(data['Lifetimes (ns)'])
 - [x] What are the minimum and maximum observed lifetimes and delta time values? Check the [MuonLab documentation](https://www.nikhef.nl/muonlab/part6/Message_Protocol_MuonLab_III_v4.pdf) to find out about the time resolution of the measurements and the maximum possible values that can be recorded. Do your measured values agree with the values listed in the documentation?
 - [x] For the delta time measurement, it might be necessary to perform some data cleaning, i.e., to remove data points with too high or too low values. Do you think that you need this in your case? What could be the reason for such extreme outliers? Implement code in `python` that can remove the outliers. 
 
-### Maximum likelihood analysis
+## Maximum likelihood analysis
 
 You are probably familiar with finding best-fit parameters using the method of minimizing the $\chi^2$, where the $\chi^2$ is defined as 
 
