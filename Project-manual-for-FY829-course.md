@@ -1,5 +1,3 @@
-# Project manual for FY829 course
-
 This page provides a manual for the experimental setup and implementation for the MuonLab measurements for the course _FY829: Research activities in experimental physics_ for first semester master students at SDU. Please refer also to the [_itslearning_](sdu.itslearning.com) page for additional information on the course. 
 
 The page is intended to give you guidance on the theoretical background you should read up on **_before and during_** the project. It also describes the basic setup of the MuonLab detectors, as well as the checks and final measurements, you will perform. Throughout this page, you will find some questionnaires that you should be able to answer at some point during the project. They provide you some guidance on the level of theoretical background knowledge we expect you to have, what things to check when you set up the measurement, and the data analysis you should perform in the end. 
@@ -49,9 +47,11 @@ After the the initial discussion of the theory background, we will proceed in se
 
 ## Familiarize yourself with the setup
 
-The basic setup is described on the [MuonLab homepage](https://www.nikhef.nl/muonlab/) under the *Setup* tab. If you're using your own computer for data taking, make sure you have the muonlab [software installed]().
+The basic setup is described on the [MuonLab homepage](https://www.nikhef.nl/muonlab/) under the *Setup* tab. If you're using your own computer for data taking, make sure you have the muonlab [software installed](https://github.com/axion-alp-dm/muonlabdocs/wiki/Software-installation).
 
 **Also make sure to document your observations, as these should be part of your final report / be mentioned in your poster.**
+
+- [x] Describe the general working principal of the MuonLab detector. What's a scintillator? How does a PMT work?
 
 ### Setting the PMT voltage
 
@@ -97,8 +97,7 @@ Once everything is set up, you can start the measurement. At the very least, you
 
 While the measurement is running, you should also work on the following questions on the general detection principle and the energy loss of the muons traversing the scintillator:
 
-- [x] Describe the general working principal of the MuonLab detector. What's a scintillator? How does a PMT work?
-- [x] Describe the general characterstics of the energy losses of charge particles in matter.
+- [x] Describe the general characteristics of the energy losses of charge particles in matter.
 - [x] What process is described by the Bethe equation?
 - [x] How is the momentum $|\vec{p}|$ related to $\beta\gamma$?
 - [x] At which momentum do we have the minimum of ionization in terms of the rest mass of a particle?
@@ -111,4 +110,4 @@ While the measurement is running, you should also work on the following question
 
 # Data analysis
 
-After the data taking is completed, you can proceed with the data analysis. You can find more details on the data analysis on [this page](). 
+After the data taking is completed, you can proceed with the data analysis. You can find more details on the data analysis on [this page](https://github.com/axion-alp-dm/muonlabdocs/wiki/Data-analysis-with-maximum-likelihood-technique). 
