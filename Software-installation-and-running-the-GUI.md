@@ -31,7 +31,7 @@ In essence, you clone the muonlab repository:
 git clone https://gitlab.nikhef.nl/muonlab/muonlab.git
 ```
 
-Then, switch to the directory you cloned the repository to. 
+Then, switch to the directory you cloned the repository to and run the GUI. 
 
 # The GUI
 
