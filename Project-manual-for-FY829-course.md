@@ -57,7 +57,7 @@ The basic setup is described on the [MuonLab homepage](https://www.nikhef.nl/muo
 
 #### Output voltage
 
-We start by connecting the MuonLab Signal Analyzer box to the computer. Open the GUI (see [software installation](https://github.com/axion-alp-dm/muonlabdocs/wiki/Software-installation)) and try to connect to the box by choosing the correct device in the drop down menu (see also the *Screenshots* tab on the [MuonLab homepage](https://www.nikhef.nl/muonlab/)). Do not connect the PMT to the box just yet. 
+We start by connecting the MuonLab Signal Analyzer box to the computer. Open the GUI (see the section titled GUI on [the software installation page](https://github.com/axion-alp-dm/muonlabdocs/wiki/Software-installation-and-running-the-GUI)) and try to connect to the box by choosing the correct device in the drop down menu (see also the *Screenshots* tab on the [MuonLab homepage](https://www.nikhef.nl/muonlab/)). Do not connect the PMT to the box just yet. 
 
 In the _Photo Multiplier Voltage_ tab of the GUI, you can adjust the high voltage supply to the PMT. Be careful: selecting a too high voltage might damage the PMT! Check the data sheet of the used PMT, a Hammamatsu R580 Tube, which is available [here](https://www.hamamatsu.com/us/en/product/optical-sensors/pmt/pmt_tube-alone/head-on-type/R580.html).
 
