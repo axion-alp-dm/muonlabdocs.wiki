@@ -6,4 +6,6 @@ The pages also provide instructions for courses and outreach projects at the Uni
 
 For the installation of the software, see the [software installation instructions](https://github.com/axion-alp-dm/muonlabdocs/wiki/Software-installation-and-running-the-GUI).
 
-We acknowledge the support of the Novo Nordisk foundation for our FysikLab student and outreach activities.
+### Acknowledgements
+
+We acknowledge the support of the Novo Nordisk foundation for their support of our FysikLab student and outreach activities.
