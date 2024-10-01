@@ -82,7 +82,7 @@ $$ \mathrm{Var}[t] = \mathrm{E}[(t - \mathrm{E}[t])^2] = \mathrm{E}[t^2] - \math
 
 - [x] Derive the expressions for $\mathrm{E}[t]$ and $\mathrm{Var}[t]$ by solving the integral explicitly. 
 
-The likelihood $\mathcal{L}$ gives the probability of measuring the data $D = (t_1, \ldots, t_n)$ given the decay time (our model parameter) $$\tau$ and follows an exponential distribution, 
+The likelihood $\mathcal{L}$ gives the probability of measuring the data $D = (t_1, \ldots, t_n)$ given the decay time (our model parameter) $\tau$ and follows an exponential distribution, 
 
 $$ \mathcal{L}(\tau | D) = \prod_{i=1}^n \frac{1}{\tau} \exp\left(-t_i / \tau\right) = \frac{1}{\tau^n} \prod_{i=1}^n \exp\left(-t_i/\tau\right)$$
 
