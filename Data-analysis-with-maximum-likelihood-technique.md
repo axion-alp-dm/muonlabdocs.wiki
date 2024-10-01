@@ -118,7 +118,7 @@ Thus, the standard deviation on $\hat{\tau}$ is
 
 $$ \sigma_{\hat{\tau}} = \frac{\tau}{\sqrt{n}}. $$
 
-Note that this is a function of the true (unknown) value of the decay time $\tau$. So what do we do to provide an estimate on the error on our MLE $\hat{\tau}$? The answer is simple: we simply replace $\tau$ in the above expression with $\hat{\tau}$, so that $\widehat{\sigma}_{\hat{\tau}} = \hat{\tau} / \sqrt{n}$. The reason we can do so lies in the transformation invariance of MLEs, i.e, if $\partial\mathcal{L}/\partial\theta = 0$ then this will also be the case for a parameter $a(\theta)$, which is a function of $\theta$, since $\partial\mathcal{L}/\partial a = \partial\mathcal{L}/\partial\theta (\partial a / \partial \theta)^{-1} = 0$. See Chapters 6.2 and 6.4 in Cowan's book for further details.
+Note that this is a function of the true (unknown) value of the decay time $\tau$. So what do we do to provide an estimate on the error on our MLE $\hat{\tau}$? The answer is simple: we replace $\tau$ in the above expression with $\hat{\tau}$, so that $\widehat{\sigma}_{\hat{\tau}} = \hat{\tau} / \sqrt{n}$. The reason we can do so lies in the transformation invariance of MLEs, i.e, if $\partial\mathcal{L}/\partial\theta = 0$ then this will also be the case for a parameter $a(\theta)$, which is a function of $\theta$, since $\partial\mathcal{L}/\partial a = \partial\mathcal{L}/\partial\theta (\partial a / \partial \theta)^{-1} = 0$. See Chapters 6.2 and 6.4 in Cowan's book for further details.
 
 - [x] From your measurements, calculate $\hat{\tau}$ and $\widehat{\sigma}_{\hat{\tau}}$. 
 
