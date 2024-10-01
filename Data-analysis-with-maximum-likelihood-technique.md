@@ -56,7 +56,7 @@ n, bins, patches = plt.hist(data['Lifetimes (ns)'])
 
 You are probably familiar with finding best-fit parameters using the method of minimizing the $\chi^2$, where the $\chi^2$ is defined as 
 
-$$ \chi^2 = \sum_{i=1}^n\frac{(y_i - f(x_i, \theta))^2}{\sigma_i}, $$
+$$ \chi^2 = \sum_{i=1}^n\frac{(y_i - f(x_i, \theta))^2}{\sigma_i^2}, $$
 
 Where $y_i$ and $x_i$ are your (one-dimensional) measurement points with associated errors $\sigma_i$. You want to describe your data with a model function $f(x, \theta)$ which depends the input $x$ and model parameters $\theta = (\theta_1, \ldots, \theta_m)$. Given $x_i$ and $y_i$ you can now minimize your $\chi^2$ function w.r.t. to your model parameters to find the best estimate for them. 
 
