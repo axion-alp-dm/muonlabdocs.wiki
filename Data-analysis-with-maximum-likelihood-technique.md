@@ -60,11 +60,11 @@ $$ \chi^2 = \sum_{i=1}^n\frac{(y_i - f(x_i, \theta))^2}{\sigma_i^2}, $$
 
 Where $y_i$ and $x_i$ are your (one-dimensional) measurement points with associated errors $\sigma_i$. You want to describe your data with a model function $f(x, \theta)$ which depends the input $x$ and model parameters $\theta = (\theta_1, \ldots, \theta_m)$. Given $x_i$ and $y_i$ you can now minimize your $\chi^2$ function w.r.t. to your model parameters to find the best estimate for them. 
 
-We could very well use the $\chi^2$ method as well by applying the model of radioactive decay to our binned histogram data. 
+We could very well use the $\chi^2$ method in our case by applying the model of radioactive decay to our binned histogram data. 
 
+- [x] Write down the law for radioactive decay. What are the model parameters? What are the measurement values $x_i$ and $y_i$ in our case?
 - [x] What are the assumptions so that we can apply the law of radioactive decay?
 - [x] Transform this law into a linear relationship. 
-- [x] Write down the law for radioactive decay. What are the model parameters? What are the measurement values $x_i$ and $y_i$ in our case?
 
 As it turns out, minimizing the $\chi^2$ is the same as maximizing the so-called likelihood function for data that follows a Gaussian distribution, i.e., your data is a random realization of a Gaussian random process. However, our data values of the measured times it takes the muon to decay, $t_i$, $i = 1, \ldots, n$ are not following a Gaussian distribution but an _exponential distribution_. (In the limit of many measurements, it is still fine to use the $\chi^2$ to determine the best-fit values of the parameters, but we will use the method of maximum likelihoods here). Its probability distribution function (pdf) is given by 
 
